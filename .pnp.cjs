@@ -12666,10 +12666,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["@protobufjs/utf8", [\
-        ["npm:1.1.0", {\
-          "packageLocation": "./.yarn/cache/@protobufjs-utf8-npm-1.1.0-02c590807c-f9bf3163d1.zip/node_modules/@protobufjs/utf8/",\
+        ["npm:1.1.1", {\
+          "packageLocation": "./.yarn/cache/@protobufjs-utf8-npm-1.1.1-77a500f5e9-9352cf54a9.zip/node_modules/@protobufjs/utf8/",\
           "packageDependencies": [\
-            ["@protobufjs/utf8", "npm:1.1.0"]\
+            ["@protobufjs/utf8", "npm:1.1.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -33449,7 +33449,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@protobufjs/inquire", "npm:1.1.0"],\
             ["@protobufjs/path", "npm:1.1.2"],\
             ["@protobufjs/pool", "npm:1.1.0"],\
-            ["@protobufjs/utf8", "npm:1.1.0"],\
+            ["@protobufjs/utf8", "npm:1.1.1"],\
             ["@types/long", "npm:4.0.2"],\
             ["@types/node", "npm:18.8.3"],\
             ["long", "npm:4.0.0"]\
@@ -33469,7 +33469,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@protobufjs/inquire", "npm:1.1.0"],\
             ["@protobufjs/path", "npm:1.1.2"],\
             ["@protobufjs/pool", "npm:1.1.0"],\
-            ["@protobufjs/utf8", "npm:1.1.0"],\
+            ["@protobufjs/utf8", "npm:1.1.1"],\
             ["@types/node", "npm:18.8.3"],\
             ["long", "npm:5.2.0"]\
           ],\
