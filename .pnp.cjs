@@ -10571,7 +10571,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/long", "npm:4.0.2"],\
             ["lodash.camelcase", "npm:4.3.0"],\
             ["long", "npm:4.0.0"],\
-            ["protobufjs", "npm:7.1.2"],\
+            ["protobufjs", "npm:7.6.0"],\
             ["yargs", "npm:16.2.0"]\
           ],\
           "linkType": "HARD"\
@@ -12607,6 +12607,13 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@protobufjs/codegen", "npm:2.0.4"]\
           ],\
           "linkType": "HARD"\
+        }],\
+        ["npm:2.0.5", {\
+          "packageLocation": "./.yarn/cache/@protobufjs-codegen-npm-2.0.5-bb74ff329d-b5f1e43b4b.zip/node_modules/@protobufjs/codegen/",\
+          "packageDependencies": [\
+            ["@protobufjs/codegen", "npm:2.0.5"]\
+          ],\
+          "linkType": "HARD"\
         }]\
       ]],\
       ["@protobufjs/eventemitter", [\
@@ -12627,6 +12634,14 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@protobufjs/inquire", "npm:1.1.0"]\
           ],\
           "linkType": "HARD"\
+        }],\
+        ["npm:1.1.1", {\
+          "packageLocation": "./.yarn/cache/@protobufjs-fetch-npm-1.1.1-b98d5396a8-64a5be675a.zip/node_modules/@protobufjs/fetch/",\
+          "packageDependencies": [\
+            ["@protobufjs/fetch", "npm:1.1.1"],\
+            ["@protobufjs/aspromise", "npm:1.1.2"]\
+          ],\
+          "linkType": "HARD"\
         }]\
       ]],\
       ["@protobufjs/float", [\
@@ -12643,6 +12658,13 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/@protobufjs-inquire-npm-1.1.0-3c7759e9ce-ca06f02eaf.zip/node_modules/@protobufjs/inquire/",\
           "packageDependencies": [\
             ["@protobufjs/inquire", "npm:1.1.0"]\
+          ],\
+          "linkType": "HARD"\
+        }],\
+        ["npm:1.1.2", {\
+          "packageLocation": "./.yarn/cache/@protobufjs-inquire-npm-1.1.2-d8a203d287-6515cd6d88.zip/node_modules/@protobufjs/inquire/",\
+          "packageDependencies": [\
+            ["@protobufjs/inquire", "npm:1.1.2"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -12670,6 +12692,13 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           "packageLocation": "./.yarn/cache/@protobufjs-utf8-npm-1.1.0-02c590807c-f9bf3163d1.zip/node_modules/@protobufjs/utf8/",\
           "packageDependencies": [\
             ["@protobufjs/utf8", "npm:1.1.0"]\
+          ],\
+          "linkType": "HARD"\
+        }],\
+        ["npm:1.1.1", {\
+          "packageLocation": "./.yarn/cache/@protobufjs-utf8-npm-1.1.1-77a500f5e9-9352cf54a9.zip/node_modules/@protobufjs/utf8/",\
+          "packageDependencies": [\
+            ["@protobufjs/utf8", "npm:1.1.1"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -29396,6 +29425,13 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["long", "npm:5.2.0"]\
           ],\
           "linkType": "HARD"\
+        }],\
+        ["npm:5.3.2", {\
+          "packageLocation": "./.yarn/cache/long-npm-5.3.2-f80d0f7d39-be215816b5.zip/node_modules/long/",\
+          "packageDependencies": [\
+            ["long", "npm:5.3.2"]\
+          ],\
+          "linkType": "HARD"\
         }]\
       ]],\
       ["loose-envify", [\
@@ -33456,22 +33492,22 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
           ],\
           "linkType": "HARD"\
         }],\
-        ["npm:7.1.2", {\
-          "packageLocation": "./.yarn/unplugged/protobufjs-npm-7.1.2-2e50888192/node_modules/protobufjs/",\
+        ["npm:7.6.0", {\
+          "packageLocation": "./.yarn/unplugged/protobufjs-npm-7.6.0-3f49e954b3/node_modules/protobufjs/",\
           "packageDependencies": [\
-            ["protobufjs", "npm:7.1.2"],\
+            ["protobufjs", "npm:7.6.0"],\
             ["@protobufjs/aspromise", "npm:1.1.2"],\
             ["@protobufjs/base64", "npm:1.1.2"],\
-            ["@protobufjs/codegen", "npm:2.0.4"],\
+            ["@protobufjs/codegen", "npm:2.0.5"],\
             ["@protobufjs/eventemitter", "npm:1.1.0"],\
-            ["@protobufjs/fetch", "npm:1.1.0"],\
+            ["@protobufjs/fetch", "npm:1.1.1"],\
             ["@protobufjs/float", "npm:1.0.2"],\
-            ["@protobufjs/inquire", "npm:1.1.0"],\
+            ["@protobufjs/inquire", "npm:1.1.2"],\
             ["@protobufjs/path", "npm:1.1.2"],\
             ["@protobufjs/pool", "npm:1.1.0"],\
-            ["@protobufjs/utf8", "npm:1.1.0"],\
+            ["@protobufjs/utf8", "npm:1.1.1"],\
             ["@types/node", "npm:18.8.3"],\
-            ["long", "npm:5.2.0"]\
+            ["long", "npm:5.3.2"]\
           ],\
           "linkType": "HARD"\
         }]\
