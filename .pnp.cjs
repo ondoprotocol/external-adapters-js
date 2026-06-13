@@ -13052,10 +13052,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["@sideway/address", [\
-        ["npm:4.1.4", {\
-          "packageLocation": "./.yarn/cache/@sideway-address-npm-4.1.4-32f94bc9f5-b9fca2a93a.zip/node_modules/@sideway/address/",\
+        ["npm:4.1.5", {\
+          "packageLocation": "./.yarn/cache/@sideway-address-npm-4.1.5-a3852745c8-3e3ea0f00b.zip/node_modules/@sideway/address/",\
           "packageDependencies": [\
-            ["@sideway/address", "npm:4.1.4"],\
+            ["@sideway/address", "npm:4.1.5"],\
             ["@hapi/hoek", "npm:9.3.0"]\
           ],\
           "linkType": "HARD"\
@@ -25150,7 +25150,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["is-ipfs", "npm:6.0.2"],\
             ["it-last", "npm:1.0.6"],\
             ["it-to-stream", "npm:1.0.0"],\
-            ["joi", "npm:17.6.2"],\
+            ["joi", "npm:17.13.4"],\
             ["multiformats", "npm:9.9.0"],\
             ["uint8arrays", "npm:3.1.0"],\
             ["uri-to-multiaddr", "npm:6.0.0"]\
@@ -25206,7 +25206,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["it-pipe", "npm:1.1.0"],\
             ["it-pushable", "npm:1.4.2"],\
             ["it-reduce", "npm:1.0.6"],\
-            ["joi", "npm:17.6.2"],\
+            ["joi", "npm:17.13.4"],\
             ["just-safe-set", "npm:2.2.3"],\
             ["multiaddr", "npm:10.0.1"],\
             ["multiformats", "npm:9.9.0"],\
@@ -27425,13 +27425,13 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["joi", [\
-        ["npm:17.6.2", {\
-          "packageLocation": "./.yarn/cache/joi-npm-17.6.2-6d088b8072-4a29330e0b.zip/node_modules/joi/",\
+        ["npm:17.13.4", {\
+          "packageLocation": "./.yarn/cache/joi-npm-17.13.4-60d7c7e85a-99e0a784f0.zip/node_modules/joi/",\
           "packageDependencies": [\
-            ["joi", "npm:17.6.2"],\
+            ["joi", "npm:17.13.4"],\
             ["@hapi/hoek", "npm:9.3.0"],\
             ["@hapi/topo", "npm:5.1.0"],\
-            ["@sideway/address", "npm:4.1.4"],\
+            ["@sideway/address", "npm:4.1.5"],\
             ["@sideway/formula", "npm:3.0.1"],\
             ["@sideway/pinpoint", "npm:2.0.0"]\
           ],\
