@@ -2048,7 +2048,7 @@ __metadata:
     ethers: ^5.4.6
     tslib: ^2.3.1
     typescript: 5.0.4
-    ws: ^7.4.6
+    ws: ^7.5.11
   languageName: unknown
   linkType: soft
 
@@ -3212,7 +3212,7 @@ __metadata:
     tslib: ^2.1.0
     typescript: 5.0.4
     uuid: ^8.3.0
-    ws: ^7.4.4
+    ws: ^7.5.11
   languageName: unknown
   linkType: soft
 
@@ -33871,7 +33871,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ws@npm:^7.3.1, ws@npm:^7.4.2, ws@npm:^7.4.4, ws@npm:^7.4.5, ws@npm:^7.4.6, ws@npm:^7.5.0":
+"ws@npm:^7.3.1, ws@npm:^7.4.2, ws@npm:^7.4.5, ws@npm:^7.4.6, ws@npm:^7.5.0":
   version: 7.5.9
   resolution: "ws@npm:7.5.9"
   peerDependencies:
@@ -33883,6 +33883,21 @@ __metadata:
     utf-8-validate:
       optional: true
   checksum: c3c100a181b731f40b7f2fddf004aa023f79d64f489706a28bc23ff88e87f6a64b3c6651fbec3a84a53960b75159574d7a7385709847a62ddb7ad6af76f49138
+  languageName: node
+  linkType: hard
+
+"ws@npm:^7.5.11":
+  version: 7.5.11
+  resolution: "ws@npm:7.5.11"
+  peerDependencies:
+    bufferutil: ^4.0.1
+    utf-8-validate: ^5.0.2
+  peerDependenciesMeta:
+    bufferutil:
+      optional: true
+    utf-8-validate:
+      optional: true
+  checksum: 3f32457a6019e6875cc0c2a037d4b4789da22a55b7be278e78845ec7614d28eaab9b36994cfdf9a18a48fe02f11c496168354b96b6ce202f65fe414cdf96f08c
   languageName: node
   linkType: hard
 
