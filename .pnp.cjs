@@ -12846,7 +12846,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@renproject/utils", "npm:2.6.0"],\
             ["@types/node", "npm:18.8.3"],\
             ["axios", "npm:0.21.4"],\
-            ["immutable", "npm:4.1.0"]\
+            ["immutable", "npm:4.3.9"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -12867,7 +12867,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["bn.js", "npm:5.2.1"],\
             ["bs58", "npm:5.0.0"],\
             ["ethers", "npm:5.7.2"],\
-            ["immutable", "npm:4.1.0"]\
+            ["immutable", "npm:4.3.9"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -12883,7 +12883,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["@types/node", "npm:18.8.3"],\
             ["bignumber.js", "npm:9.1.2"],\
             ["bn.js", "npm:5.2.1"],\
-            ["immutable", "npm:4.1.0"]\
+            ["immutable", "npm:4.3.9"]\
           ],\
           "linkType": "HARD"\
         }]\
@@ -12903,7 +12903,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["create-hash", "npm:1.2.0"],\
             ["ethers", "npm:5.7.2"],\
             ["events", "npm:3.3.0"],\
-            ["immutable", "npm:4.1.0"],\
+            ["immutable", "npm:4.3.9"],\
             ["keccak", "npm:3.0.2"],\
             ["web3-utils", "npm:1.8.0"]\
           ],\
@@ -23680,7 +23680,7 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
             ["fp-ts", "npm:1.19.3"],\
             ["fs-extra", "npm:7.0.1"],\
             ["glob", "npm:7.2.0"],\
-            ["immutable", "npm:4.1.0"],\
+            ["immutable", "npm:4.3.9"],\
             ["io-ts", "npm:1.10.4"],\
             ["lodash", "npm:4.17.21"],\
             ["merkle-patricia-tree", "npm:4.2.4"],\
@@ -24366,10 +24366,10 @@ function $$SETUP_STATE(hydrateRuntimeState, basePath) {
         }]\
       ]],\
       ["immutable", [\
-        ["npm:4.1.0", {\
-          "packageLocation": "./.yarn/cache/immutable-npm-4.1.0-f6635927b8-b9bc1f14fb.zip/node_modules/immutable/",\
+        ["npm:4.3.9", {\
+          "packageLocation": "./.yarn/cache/immutable-npm-4.3.9-04378617c7-08cdd3cc99.zip/node_modules/immutable/",\
           "packageDependencies": [\
-            ["immutable", "npm:4.1.0"]\
+            ["immutable", "npm:4.3.9"]\
           ],\
           "linkType": "HARD"\
         }]\
